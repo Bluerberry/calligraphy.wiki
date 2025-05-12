@@ -63,7 +63,7 @@ Allow alternative names for arguments. Aliases must be unique within the context
 ```
 
 ### Local settings (**optional**)
-Provide local settings that override global behaviour. Local settings are formatted the same as global settings. Read more about global settings [here](#global-settings).
+Provide local settings that override global behaviour. Local settings are formatted the same as global settings. Read more about global settings on the Settings page.
 
 ```python
 @calligraphy.localSettings({
